@@ -5,7 +5,6 @@ JUnit 5 plugin for Kiwi TCMS
 [![Coverage Status](https://codecov.io/gh/kiwitcms/junit-plugin/branch/master/graph/badge.svg?token=2BCuQxHh2J)](https://codecov.io/gh/kiwitcms/junit-plugin)
 [![TP for kiwitcms/junit-plugin (master)](https://img.shields.io/badge/kiwi%20tcms-results-9ab451.svg)](https://tcms.kiwitcms.org/plan/25/)
 [![Maven Central](https://img.shields.io/maven-central/v/org.kiwitcms.java/kiwitcms-junit-plugin.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22org.kiwitcms.java%22%20AND%20a:%22kiwitcms-junit-plugin%22)
-[![Become-a-sponsor](https://opencollective.com/kiwitcms/tiers/sponsor/badge.svg?label=sponsors&color=brightgreen)](https://opencollective.com/kiwitcms#contributors)
 [![Twitter](https://img.shields.io/twitter/follow/KiwiTCMS.svg)](https://twitter.com/KiwiTCMS)
 
 ## Installation & usage
